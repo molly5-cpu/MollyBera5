@@ -9,9 +9,9 @@ import fs from "node:fs";
 
 // ---------- CONFIG: edit these ----------
 const SERVER = "bera";          // server slug as it appears in the MapleIdle.gg URL
-const GUILDS = ["YourGuild"];   // one or more guild names
+const GUILDS = ["Molly"];   // one or more guild names
 const OUT_FILE = "data.json";
-const BASE = "https://mapleidle.gg";
+const BASE = "https://mapleidle.gg/guild/bera/Molly";
 const HEADERS = {
   // Identify yourself so the site owner can contact you. Edit this.
   "User-Agent": "guild-dashboard/1.0 (contact: your-discord-or-email)",
